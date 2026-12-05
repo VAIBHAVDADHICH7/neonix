@@ -19,7 +19,7 @@ export default function ServiceFooter() {
               </div>
             </a>
             <p className="text-gray-400 text-xs leading-relaxed mb-4">
-              Government-registered Solar EPC company based in {SITE_CONFIG.address.city}, {SITE_CONFIG.address.state}. Delivering turnkey residential, commercial, and industrial rooftop solar plants with PM Surya Ghar subsidy liaisoning, net-metering, and lifetime care.
+              Government-registered Solar EPC company based in {SITE_CONFIG.address.city}, serving residential, commercial, and industrial clients across {SITE_CONFIG.address.state} with turnkey solar plants, PM Surya Ghar subsidy liaisoning, net metering, and lifetime care.
             </p>
             <div className="flex flex-wrap gap-1.5 text-[10px] text-gray-300 mb-3">
               <span className="bg-emerald-500/15 text-emerald-400 font-semibold px-2 py-0.5 rounded border border-emerald-500/30">

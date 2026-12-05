@@ -3,13 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.neonixinfra.in/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://www.neonixinfra.in/images/logo.svg</image:loc>
-      <image:title>Neonix Infra Solutions Logo</image:title>
-      <image:caption>Official logo of Neonix Infra Solutions LLP, certified solar EPC company in India</image:caption>
+      <image:title>Neonix Infra Solutions — Solar Panel Dealer in Jaipur</image:title>
+      <image:caption>Official logo of Neonix Infra Solutions LLP, certified solar panel EPC company in Jaipur, Rajasthan</image:caption>
       <image:geo_location>Jaipur, Rajasthan, India</image:geo_location>
     </image:image>
     <image:image>
@@ -20,14 +20,14 @@
     </image:image>
     <image:image>
       <image:loc>https://www.neonixinfra.in/images/1.webp</image:loc>
-      <image:title>Neonix Rooftop Solar Installation in India</image:title>
-      <image:caption>Clean and green rooftop solar power plant under PM Surya Ghar Muft Bijli Yojana</image:caption>
+      <image:title>Neonix Rooftop Solar Panel Installation in Jaipur</image:title>
+      <image:caption>Clean and green rooftop solar panel system in Jaipur under PM Surya Ghar Muft Bijli Yojana</image:caption>
       <image:geo_location>Jaipur, Rajasthan, India</image:geo_location>
     </image:image>
     <image:image>
       <image:loc>https://www.neonixinfra.in/images/residential-solar.webp</image:loc>
-      <image:title>Rooftop Solar for Residential Homes and Villas</image:title>
-      <image:caption>Customized grid-tied home solar panels with government subsidy up to ₹78,000</image:caption>
+      <image:title>Residential Solar Panels in Jaipur for Homes and Villas</image:title>
+      <image:caption>Customized grid-tied solar panels in Jaipur with government subsidy up to ₹78,000</image:caption>
       <image:geo_location>Jaipur, Rajasthan, India</image:geo_location>
     </image:image>
     <image:image>

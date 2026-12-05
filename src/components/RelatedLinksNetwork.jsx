@@ -5,18 +5,18 @@ export default function RelatedLinksNetwork({ currentSlug = '', showExternal = f
       title: 'Residential Rooftop Solar (1kW–10kW)',
       badge: 'Home Installation',
       badgeColor: '#0F9D58',
-      desc: 'Turnkey residential rooftop solar installations in Jaipur with Tier-1 bifacial panels, JVVNL net metering, and 90% bill reduction.',
+      desc: 'Turnkey residential rooftop solar installations across Rajasthan with Tier-1 bifacial panels, DISCOM net metering, and 90% bill reduction.',
       href: '/residential-solar',
-      actionLabel: 'View Jaipur Residential Solar Packages (1kW–10kW)',
+      actionLabel: 'View Residential Solar Packages (1kW–10kW)',
     },
     {
       slug: 'pmsuryaghar',
       title: 'PM Surya Ghar Rajasthan Guide',
       badge: '₹78k DBT Subsidy',
       badgeColor: '#00BFA6',
-      desc: 'Official 2026 handbook for ₹78,000 direct bank subsidy, JVVNL net-metering eligibility, and 7% solar loans.',
+      desc: 'Official 2026 handbook for ₹78,000 direct bank subsidy, JVVNL/DISCOM net metering eligibility, and 7% solar loans.',
       href: '/pm-surya-ghar-yojana',
-      actionLabel: 'Read PM Surya Ghar ₹78k Subsidy & JVVNL Guide',
+      actionLabel: 'Read PM Surya Ghar ₹78k Subsidy & DISCOM Guide',
     },
     {
       slug: 'calculator',
@@ -68,7 +68,7 @@ export default function RelatedLinksNetwork({ currentSlug = '', showExternal = f
       title: 'Solar EPC Terms & Conditions',
       badge: 'Legal & Contracts',
       badgeColor: '#6B7280',
-      desc: 'Clear, transparent service-level agreements (SLA), net-metering liaisoning commitments, and DISCOM timelines.',
+      desc: 'Clear, transparent service-level agreements (SLA), net metering liaisoning commitments, and DISCOM timelines.',
       href: '/terms',
       actionLabel: 'Review Solar EPC Service Terms & SLA',
     },
@@ -200,7 +200,7 @@ export default function RelatedLinksNetwork({ currentSlug = '', showExternal = f
               Official Government &amp; Regulatory Energy Portals
             </h2>
             <p className="text-xs sm:text-sm text-gray-300 mt-2">
-              Verify official solar subsidy notifications, net-metering regulations, low-interest bank loans, and statutory standards directly on Govt. of India portals.
+              Verify official solar subsidy notifications, net metering regulations, low-interest bank loans, and statutory standards directly on Govt. of India portals.
             </p>
           </div>
 

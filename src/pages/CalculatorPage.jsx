@@ -169,9 +169,9 @@ export default function CalculatorPage() {
               <div className="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-600 flex items-center justify-center font-black text-lg mb-4">
                 DCR
               </div>
-              <h3 className="text-lg font-bold text-[#111827] mb-2">DCR Panels (Subsidy Eligible)</h3>
+              <h3 className="text-lg font-bold text-[#111827] mb-2">DCR Panels & "Give It Up"</h3>
               <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                <strong>Domestic Content Requirement (DCR)</strong> panels are manufactured in India using indigenous solar cells and modules. MNRE mandates DCR panels for all residential PM Surya Ghar DBT subsidies up to ₹78,000.
+                <strong>Domestic Content Requirement (DCR)</strong> panels are made in India with indigenous cells & modules, required for PM Surya Ghar subsidies up to ₹78,000. Want imported modules? The official "Give It Up" option lets you install them with full net metering.
               </p>
             </div>
 
@@ -182,7 +182,7 @@ export default function CalculatorPage() {
               </div>
               <h3 className="text-lg font-bold text-[#111827] mb-2">Non-DCR Panels (C&I Commercial)</h3>
               <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                Non-DCR panels utilize imported cells offering high-efficiency TopCon technology at a lower capital cost. They are ideal for commercial and industrial buildings claiming <strong>40% accelerated depreciation</strong> tax savings.
+                Non-DCR panels utilize imported cells offering high-efficiency TOPCon technology at a lower capital cost. They are ideal for commercial and industrial buildings claiming <strong>40% accelerated depreciation</strong> tax savings.
               </p>
             </div>
 
@@ -202,9 +202,9 @@ export default function CalculatorPage() {
               <div className="w-12 h-12 rounded-xl bg-teal-500/10 text-teal-600 flex items-center justify-center font-black text-lg mb-4">
                 NET
               </div>
-              <h3 className="text-lg font-bold text-[#111827] mb-2">Bi-directional Net Metering</h3>
+              <h3 className="text-lg font-bold text-[#111827] mb-2">Net Metering & Fast Approvals</h3>
               <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                A bi-directional net meter records both imported units from the electricity board (DISCOM) and exported solar units. Any surplus generation during peak sunlight hours is banked and subtracted from your grid bill.
+                Records imported and exported solar units. Under updated rules, systems up to <strong>10 kW enjoy fast-track feasibility</strong> within 7–15 days, with annual banking settlement in March, and Virtual / Group Net Metering support.
               </p>
             </div>
 
@@ -215,7 +215,7 @@ export default function CalculatorPage() {
               </div>
               <h3 className="text-lg font-bold text-[#111827] mb-2">Roof Area Sizing Formula</h3>
               <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                Standard Mono PERC / TopCon panels require approx. <strong>64 to 70 sq. ft.</strong> of shadow-free rooftop area per 1 kW (2 solar panels). A standard 3 kW residential setup requires roughly 192 to 210 sq. ft.
+                Standard Mono PERC / TOPCon panels require approx. <strong>64 to 70 sq. ft.</strong> of shadow-free rooftop area per 1 kW (2 solar panels). A standard 3 kW residential setup requires roughly 192 to 210 sq. ft.
               </p>
             </div>
           </div>

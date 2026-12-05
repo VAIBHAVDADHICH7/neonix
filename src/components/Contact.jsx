@@ -147,7 +147,7 @@ export default function Contact() {
                   Ready to Cut Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00BFA6] via-[#0F9D58] to-[#00BFA6]">Electricity Bills?</span>
                 </h2>
                 <p className="text-gray-300 text-xs sm:text-base mt-2 sm:mt-3 leading-relaxed font-normal max-w-lg mx-auto lg:mx-0">
-                  Talk to our friendly solar team for a free roof check, custom solar plan, and easy government subsidy help.
+                  Talk to our engineering team in Jaipur for a free roof survey, custom system pricing, and end-to-end DISCOM &amp; PM Surya Ghar subsidy support.
                 </p>
               </div>
 
@@ -507,7 +507,7 @@ export default function Contact() {
                 </div>
               </div>
               <p className="text-gray-300 text-xs sm:text-sm leading-relaxed max-w-sm font-normal">
-                Your trusted partner for rooftop solar power in India. Cut electricity bills by 90% with government subsidy and complete installation support.
+                Based in Jaipur and serving clients across Rajasthan—helping homes and businesses cut electricity bills by up to 90% with turnkey solar EPC, PM Surya Ghar subsidies, and DISCOM net metering.
               </p>
               <div className="flex flex-wrap gap-1.5 text-[10px] text-gray-300 font-semibold pt-0.5">
                 <span className="bg-emerald-500/15 text-emerald-400 px-2 py-0.5 rounded border border-emerald-500/30">
@@ -564,7 +564,7 @@ export default function Contact() {
 
             {/* Solar Solutions (Internal Links) */}
             <div className="lg:col-span-2 space-y-2.5 sm:space-y-3">
-              <h4 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white mb-2 sm:mb-4">{FOOTER_SECTIONS.services.title}</h4>
+              <h3 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white mb-2 sm:mb-4">{FOOTER_SECTIONS.services.title}</h3>
               <ul className="space-y-2 text-xs text-gray-300">
                 {FOOTER_SECTIONS.services.links.map((link) => (
                   <li key={link.name}>
@@ -578,7 +578,7 @@ export default function Contact() {
 
             {/* Quick Links & Tools (Internal Links) */}
             <div className="lg:col-span-2 space-y-2.5 sm:space-y-3">
-              <h4 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white mb-2 sm:mb-4">{FOOTER_SECTIONS.toolsAndGuides.title}</h4>
+              <h3 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white mb-2 sm:mb-4">{FOOTER_SECTIONS.toolsAndGuides.title}</h3>
               <ul className="space-y-2 text-xs text-gray-300">
                 {FOOTER_SECTIONS.toolsAndGuides.links.map((link) => (
                   <li key={link.name}>
@@ -592,7 +592,7 @@ export default function Contact() {
 
             {/* Govt. & Official Portals (External Links - nofollow preserves domain authority) */}
             <div className="lg:col-span-3 space-y-2.5 sm:space-y-3">
-              <h4 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white mb-2 sm:mb-4">{FOOTER_SECTIONS.governmentPortals.title}</h4>
+              <h3 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white mb-2 sm:mb-4">{FOOTER_SECTIONS.governmentPortals.title}</h3>
               <ul className="space-y-2 text-xs text-gray-300">
                 {FOOTER_SECTIONS.governmentPortals.links.map((link) => (
                   <li key={link.name}>
@@ -611,7 +611,7 @@ export default function Contact() {
 
             {/* Legal & Policies */}
             <div className="lg:col-span-2 space-y-2.5 sm:space-y-3">
-              <h4 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white mb-2 sm:mb-4">{FOOTER_SECTIONS.legal.title}</h4>
+              <h3 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white mb-2 sm:mb-4">{FOOTER_SECTIONS.legal.title}</h3>
               <ul className="space-y-2 text-xs text-gray-300">
                 {FOOTER_SECTIONS.legal.links.map((link) => (
                   <li key={link.name}>
@@ -625,7 +625,7 @@ export default function Contact() {
 
             {/* Newsletter */}
             <div className="sm:col-span-2 lg:col-span-3 space-y-2.5 sm:space-y-3">
-              <h4 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white mb-2 sm:mb-4">Solar Updates</h4>
+              <h3 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white mb-2 sm:mb-4">Solar Updates</h3>
               <p className="text-xs text-gray-300 leading-relaxed font-normal">
                 Get helpful tips on saving electricity and government solar news.
               </p>
@@ -666,7 +666,7 @@ export default function Contact() {
                 LLPIN: {SITE_CONFIG.llpin} &bull; GSTIN: {SITE_CONFIG.gstin}
               </p>
             </div>
-            <p className="text-gray-300">Govt. Approved PM Surya Ghar Partner in India</p>
+            <p className="text-gray-300">Govt. Approved PM Surya Ghar Solar Panel Partner in Jaipur, Rajasthan</p>
           </div>
 
         </div>

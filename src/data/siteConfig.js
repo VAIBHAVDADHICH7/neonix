@@ -8,9 +8,9 @@ export const SITE_CONFIG = {
   legalName: 'Neonix Infra Solutions LLP',
   llpin: 'ACW-6405',
   gstin: '08AAZFN7491B1ZN',
-  tagline: 'Clean & Green Energy Solutions in India',
+  tagline: 'Turnkey Rooftop Solar EPC Across Rajasthan',
   description:
-    'Certified rooftop solar installation company in India specializing in residential, commercial, and industrial clean green energy systems under PM Surya Ghar Muft Bijli Yojana.',
+    'Certified solar EPC company based in Jaipur, serving residential, commercial, and industrial clients across Rajasthan under PM Surya Ghar Muft Bijli Yojana.',
   url: 'https://www.neonixinfra.in',
   logo: '/images/logo.svg',
   favicon: '/favicon.ico',

@@ -82,7 +82,7 @@ const SEARCH_DATABASE = [
     id: 'ind-solar',
     title: 'Solar for Factories (Industrial)',
     category: 'Solutions',
-    desc: 'Heavy-duty MW-scale solar EPC, 33kV HT net-metering & Klip-Lok clamps.',
+    desc: 'Heavy-duty MW-scale solar EPC, 33kV HT net metering & Klip-Lok clamps.',
     href: '/industrial-solar',
     icon: '🏭',
   },
@@ -114,7 +114,7 @@ const SEARCH_DATABASE = [
     id: 'faq-section',
     title: 'Frequently Asked Questions (FAQs)',
     category: 'Help',
-    desc: 'Common questions on net-metering timeline, cloudy days, and subsidies.',
+    desc: 'Common questions on net metering timeline, cloudy days, and subsidies.',
     href: '/#faq',
     icon: '❓',
   },
@@ -553,43 +553,47 @@ export default function Navbar({ onOpenConsultation, currentService, isServicePa
                   </svg>
                 </button>
 
-                {/* Minimalist Solutions Dropdown Card */}
-                {servicesOpen && (
-                  <div
-                    className="absolute top-full left-0 pt-2 z-50 nav-dropdown-animate"
-                    onMouseEnter={handleDropdownEnter}
-                    onMouseLeave={handleDropdownLeave}
-                  >
-                    <div className="w-72 bg-[#0F172A]/95 border border-white/15 rounded-2xl p-2 shadow-2xl backdrop-blur-xl space-y-1">
-                      {servicesList.map((srv) => {
-                        const isActive = currentService === srv.id;
-                        return (
-                          <a
-                            key={srv.id}
-                            href={srv.href}
-                            onClick={() => setServicesOpen(false)}
-                            className={`flex items-center justify-between p-2 rounded-xl transition-colors ${
-                              isActive
-                                ? 'bg-emerald-500/15 text-white'
-                                : 'hover:bg-white/5 text-gray-200'
-                            }`}
-                          >
-                            <div className="flex items-center gap-2.5">
-                              <span className="text-base">{srv.icon}</span>
-                              <div className="leading-tight">
-                                <span className="text-xs font-bold block">{srv.name}</span>
-                                <span className="text-[10px] text-gray-400 line-clamp-1">{srv.desc}</span>
-                              </div>
+                {/* Minimalist Solutions Dropdown Card (kept mounted in DOM for crawler link discovery) */}
+                <div
+                  aria-hidden={!servicesOpen}
+                  className={`absolute top-full left-0 pt-2 z-50 transition-all duration-200 ${
+                    servicesOpen
+                      ? 'opacity-100 visible translate-y-0 pointer-events-auto'
+                      : 'opacity-0 invisible -translate-y-1 pointer-events-none'
+                  }`}
+                  onMouseEnter={handleDropdownEnter}
+                  onMouseLeave={handleDropdownLeave}
+                >
+                  <div className="w-72 bg-[#0F172A]/95 border border-white/15 rounded-2xl p-2 shadow-2xl backdrop-blur-xl space-y-1">
+                    {servicesList.map((srv) => {
+                      const isActive = currentService === srv.id;
+                      return (
+                        <a
+                          key={srv.id}
+                          href={srv.href}
+                          tabIndex={servicesOpen ? 0 : -1}
+                          onClick={() => setServicesOpen(false)}
+                          className={`flex items-center justify-between p-2 rounded-xl transition-colors ${
+                            isActive
+                              ? 'bg-emerald-500/15 text-white'
+                              : 'hover:bg-white/5 text-gray-200'
+                          }`}
+                        >
+                          <div className="flex items-center gap-2.5">
+                            <span className="text-base">{srv.icon}</span>
+                            <div className="leading-tight">
+                              <span className="text-xs font-bold block">{srv.name}</span>
+                              <span className="text-[10px] text-gray-400 line-clamp-1">{srv.desc}</span>
                             </div>
-                            <span className="text-[9px] text-emerald-400 font-semibold shrink-0 ml-1">
-                              {srv.badge}
-                            </span>
-                          </a>
-                        );
-                      })}
-                    </div>
+                          </div>
+                          <span className="text-[9px] text-emerald-400 font-semibold shrink-0 ml-1">
+                            {srv.badge}
+                          </span>
+                        </a>
+                      );
+                    })}
                   </div>
-                )}
+                </div>
               </div>
 
               {/* Minimal Nav Links */}

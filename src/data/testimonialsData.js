@@ -20,7 +20,7 @@ export const TESTIMONIALS = [
     id: 2,
     quote: 'The subsidy process was completely seamless and transparent.',
     story:
-      'I was skeptical about government benefits paperwork, but Neonix handled everything from National Portal registration to DISCOM net-metering. The ₹78,000 domestic govt. benefits got credited directly to my bank account within 30 days.',
+      'I was skeptical about government benefits paperwork, but Neonix handled everything from National Portal registration to DISCOM net metering. The ₹78,000 domestic govt. benefits got credited directly to my bank account within 30 days.',
     author: 'Kanishka Sharma',
     role: 'Villa Owner',
     location: 'Mansarovar, Jaipur',

@@ -16,10 +16,10 @@ export default function WhySolar() {
           <span className="text-xs font-bold uppercase tracking-wider text-[#0b7542]">Why Choose Solar</span>
         </div>
         <h2 className="text-2xl sm:text-4xl font-extrabold text-[#111827] tracking-tight">
-          Why Going Solar Makes Complete Sense
+          Why Homeowners &amp; Businesses Switch to Solar
         </h2>
         <p className="text-[#374151] text-xs sm:text-base md:text-lg mt-2 sm:mt-3 font-normal">
-          Save money every month, get government cash support, and produce clean electricity on your own roof.
+          Cut monthly electricity bills by up to 90%, claim central government subsidies, and generate reliable clean power on your own roof across Rajasthan.
         </p>
       </div>
 

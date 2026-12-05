@@ -1,6 +1,6 @@
 export default function HeroBackground({
   bgImage = '/images/residential-solar.webp',
-  alt = 'Neonix rooftop solar panel installation on residential home in India',
+  alt = 'Rooftop solar panel installation on a residential home in Jaipur, Rajasthan by Neonix',
   showGlowOrbs = true,
   className = '',
 }) {

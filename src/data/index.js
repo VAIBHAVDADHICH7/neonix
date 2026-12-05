@@ -9,3 +9,4 @@ export * from './navigation';
 export * from './testimonialsData';
 export * from './trustSignalsData';
 export * from './faqData';
+export * from './jaipurSolarData';

@@ -9,6 +9,7 @@ const Solutions = lazy(() => import('./components/Solutions'));
 const WhySolar = lazy(() => import('./components/WhySolar'));
 const CalculatorTeaser = lazy(() => import('./components/CalculatorTeaser'));
 const SavingsHub = lazy(() => import('./components/SavingsHub'));
+const JaipurSolarGuide = lazy(() => import('./components/JaipurSolarGuide'));
 const Testimonials = lazy(() => import('./components/Testimonials'));
 const TrustSignals = lazy(() => import('./components/TrustSignals'));
 const FAQ = lazy(() => import('./components/FAQ'));
@@ -44,13 +45,23 @@ function App() {
     window.addEventListener('touchstart', triggerLoad, { passive: true, once: true });
     window.addEventListener('mousemove', triggerLoad, { passive: true, once: true });
 
-    const timer = setTimeout(() => setLoadBelowFold(true), 1500);
+    // Mount below-the-fold sections right after initial Hero paint so crawlers and fast snapshots see full content
+    let idleId = null;
+    let timer = null;
+    if (typeof window !== 'undefined' && 'requestIdleCallback' in window) {
+      idleId = window.requestIdleCallback(() => setLoadBelowFold(true), { timeout: 200 });
+    } else {
+      timer = setTimeout(() => setLoadBelowFold(true), 120);
+    }
 
     return () => {
       window.removeEventListener('scroll', triggerLoad);
       window.removeEventListener('touchstart', triggerLoad);
       window.removeEventListener('mousemove', triggerLoad);
-      clearTimeout(timer);
+      if (idleId !== null && 'cancelIdleCallback' in window) {
+        window.cancelIdleCallback(idleId);
+      }
+      if (timer !== null) clearTimeout(timer);
     };
   }, []);
 
@@ -162,11 +173,11 @@ function App() {
       <main id="main-content" className="flex-grow">
         {/* Hero Section & Landing Proposal Form */}
         <Hero 
-          badgeText="Tier-1 Solar EPC Contractor • Jaipur & Rajasthan"
-          title="Solar Company in Jaipur & Rajasthan |"
-          highlightText="Rooftop Solar EPC - Neonix"
-          subtitle="Leading rooftop solar company in Jaipur & Rajasthan delivering turnkey EPC engineering, procurement, and installation for residential homes, commercial complexes, and factories."
-          trustChips={['✓ Tier-1 EPC Engineering', '✓ JVVNL Net Metering', '✓ 25-Yr Performance Guarantee', '✓ 100% In-House Team']}
+          badgeText="PM Surya Ghar Empanelled EPC"
+          title="Turnkey Rooftop Solar"
+          highlightText="For Homes & Industry"
+          subtitle="High-efficiency rooftop solar systems across Rajasthan—engineered for 30+ years of performance, up to 90% bill savings, and hassle-free PM Surya Ghar subsidies."
+          trustChips={['✓ Tier-1 ALMM Panels', '✓ JVVNL & DISCOM Net Metering', '✓ ₹78,000 Govt. Subsidy', '✓ 25–30 Yr Warranty']}
           onOpenConsultation={() => handleOpenConsultation()} 
           onScrollToCalculator={() => {
             const el = document.getElementById('savings-hub') || document.getElementById('roi-calculator');
@@ -174,13 +185,13 @@ function App() {
           }}
         />
 
-        {/* Below-the-fold content deferred until after initial LCP paint (on scroll, touch, or idle) */}
+        {/* Below-the-fold content mounted immediately after initial paint */}
         {loadBelowFold && (
           <Suspense fallback={null}>
             {/* Step 1 of 4: What do you offer? */}
             <Solutions onSelectSolution={(sol) => handleOpenConsultation({ connectionType: sol })} />
 
-            {/* Why Solar: Top 10 High-Impact Benefits */}
+            {/* Why Solar: Top High-Impact Benefits */}
             <WhySolar />
 
             {/* Interactive Solar ROI Teaser Widget Linking to /solar-calculator */}
@@ -188,6 +199,9 @@ function App() {
 
             {/* Step 2 of 4: How much can I save? (Consolidated Hub: Bill Slider + Govt Subsidy + Roof Quiz) */}
             <SavingsHub onOpenConsultation={handleOpenConsultation} />
+
+            {/* Comprehensive Jaipur Solar Panel Guide, Price Table & Localities */}
+            <JaipurSolarGuide onOpenConsultation={handleOpenConsultation} />
 
             {/* Step 3 of 4: Can I trust you? */}
             <TrustSignals />

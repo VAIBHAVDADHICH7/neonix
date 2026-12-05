@@ -15,10 +15,10 @@ export default function TrustSignals() {
         </div>
 
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#111827] tracking-tight">
-          Certified installers, trusted by 500+ customers
+          Certified Solar Engineering, Trusted Across 500+ Rooftops
         </h2>
         <p className="text-[#374151] text-xs sm:text-base mt-2 font-normal">
-          Strict adherence to Indian national grid codes, safety standards, and MNRE quality benchmarks.
+          Strict adherence to JVVNL, AVVNL &amp; JdVVNL grid codes, RERC safety standards, and MNRE ALMM quality benchmarks.
         </p>
       </div>
 

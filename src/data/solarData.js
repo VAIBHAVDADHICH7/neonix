@@ -37,7 +37,7 @@ export const SOLAR_DATA = {
       capacity: '3 kW System',
       bestFor: 'Small Homes (Bill ~₹3,000/mo)',
       price: '₹1,95,000',
-      subsidy: '₹78,000',
+      subsidy: '₹78,000 (Central Cap)',
       net: '₹1,17,000',
       units: '~360 Units/mo',
       popular: false,
@@ -46,7 +46,7 @@ export const SOLAR_DATA = {
       capacity: '5 kW System',
       bestFor: 'Standard 2-3 BHK Homes with AC',
       price: '₹2,80,000',
-      subsidy: '₹78,000',
+      subsidy: '₹78,000 (Central Cap)',
       net: '₹2,02,000',
       units: '~600 Units/mo',
       popular: true,
@@ -55,7 +55,7 @@ export const SOLAR_DATA = {
       capacity: '8 kW System',
       bestFor: 'Large Villas & Joint Families',
       price: '₹4,40,000',
-      subsidy: '₹78,000',
+      subsidy: '₹78,000 (Central Cap)',
       net: '₹3,62,000',
       units: '~960 Units/mo',
       popular: false,
@@ -64,7 +64,7 @@ export const SOLAR_DATA = {
       capacity: '10 kW System',
       bestFor: 'Luxury Homes & Commercial Setups',
       price: '₹5,20,000',
-      subsidy: '₹78,000',
+      subsidy: '₹78,000 (Central Cap)',
       net: '₹4,42,000',
       units: '~1,200 Units/mo',
       popular: false,
@@ -81,9 +81,9 @@ export const SOLAR_DATA = {
     },
     {
       step: '02',
-      title: 'DISCOM Feasibility Approval',
+      title: 'Fast-Track Feasibility Approval',
       time: 'Day 3–7',
-      desc: 'Your local electricity board approves your net-metering connection with zero friction.',
+      desc: 'Systems up to 10 kW enjoy fast-track feasibility approval, cleared within 7–15 days by your DISCOM.',
     },
     {
       step: '03',
@@ -98,6 +98,16 @@ export const SOLAR_DATA = {
       desc: 'Government transfers the ₹78,000 subsidy directly to your registered bank account via PFMS.',
     },
   ],
+
+  // Latest Policy Provisions (MNRE & RERC)
+  policyUpdates: {
+    feasibilityExemptionKw: 10,
+    rercSettlementMonth: 'March (Annual)',
+    virtualNetMetering: 'Available for multi-story apartments & RWAs',
+    groupNetMetering: 'Available for multi-meter residential & commercial consumers',
+    janSamarthLoanRate: '7.00% p.a. (Collateral-Free up to ₹2 Lakh)',
+    commercialOpenAccessLimitKw: 100,
+  },
 };
 
 export const PM_SURYA_GHAR_SUBSIDY_OPTIONS = [

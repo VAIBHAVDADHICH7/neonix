@@ -1,26 +1,31 @@
 # Neonix Infra Solutions
 
-> Neonix Infra Solutions is a premier certified rooftop solar EPC contractor in India specializing in residential, commercial, and industrial solar installations under the PM Surya Ghar Muft Bijli Yojana government subsidy scheme.
+> Neonix Infra Solutions LLP is a certified solar panel dealer and rooftop solar EPC contractor based in Mansarovar, Jaipur, serving residential, commercial, and industrial clients across Rajasthan (including Jaipur, Kota, Ajmer, Sikar, Alwar, Jodhpur, Udaipur, and Bhiwadi) under the PM Surya Ghar Muft Bijli Yojana scheme.
 
-Neonix provides end-to-end clean energy solutions including MNRE-approved Tier-1 solar panel installation, DISCOM net metering facilitation (JVVNL, AVVNL, JdVVNL, and pan-India state DISCOMs), zero-down solar financing options, and 30-year Annual Maintenance Contracts (AMC) to help homes and businesses reduce electricity bills by up to 90%.
+Neonix provides end-to-end solar EPC solutions across Rajasthan including MNRE-approved Tier-1 N-Type TOPCon & Mono PERC solar installation, JVVNL/AVVNL/JdVVNL net metering facilitation, zero-down solar financing options, and 25–30 year Annual Maintenance Contracts (AMC) to reduce electricity bills by up to 90%.
 
-## PM Surya Ghar Muft Bijli Yojana Subsidy Breakdown
-- **1 kW System**: ₹30,000 Direct Benefit Transfer (DBT) subsidy
-- **2 kW System**: ₹60,000 Direct Benefit Transfer (DBT) subsidy
-- **3 kW to 10 kW System**: ₹78,000 Direct Benefit Transfer (DBT) maximum residential subsidy
-- **Commercial / Industrial**: Accelerated Depreciation (AD) tax benefits and customized CAPEX / OPEX models
+## Indicative Turnkey Solar Pricing in Rajasthan (2026) & PM Surya Ghar Subsidy
+- **1 kW Solar System**: ₹62,000–₹75,000 gross | ₹30,000 DBT subsidy | ₹32,000–₹45,000 net (~120–140 units/mo)
+- **2 kW Solar System**: ₹1,22,000–₹1,40,000 gross | ₹60,000 DBT subsidy | ₹62,000–₹80,000 net (~240–280 units/mo)
+- **3 kW Solar System**: ₹1,78,000–₹1,95,000 gross | ₹78,000 (Central Cap) DBT subsidy | ₹1,00,000–₹1,17,000 net (~360–420 units/mo)
+- **5 kW Solar System**: ₹2,80,000–₹3,15,000 gross | ₹78,000 (Central Cap) DBT subsidy | ₹2,02,000–₹2,37,000 net (~600–700 units/mo)
+- **10 kW Solar System**: ₹5,20,000–₹5,40,000 gross | ₹78,000 (Central Cap) DBT subsidy | ₹4,42,000–₹4,62,000 net (~1,200–1,400 units/mo)
+- **Commercial / Industrial in Rajasthan**: Accelerated Depreciation (40% Tax AD) and customized CAPEX / OPEX models across Sitapura, VKI, Bagru, Mahindra World City, Bhiwadi, Kota, and Neemrana.
+
+## Jaipur Office & Rajasthan Coverage
+Jaipur (Mansarovar Office, Vaishali Nagar, Jagatpura, Malviya Nagar, Sodala, C-Scheme, Civil Lines, Bani Park, Vidyadhar Nagar, Jhotwara, Sanganer, Tonk Road, Ajmer Road, Sitapura Industrial Area, VKI) and regional Rajasthan hubs (Kota, Ajmer, Sikar, Alwar, Bhiwadi, Neemrana, Jodhpur, Udaipur).
 
 ## Hardware & Engineering Specifications
-- **Solar Modules**: Tier-1 ALMM & DCR compliant Mono PERC and TopCon Bifacial solar panels (25 to 30-year performance warranty)
+- **Solar Modules**: Tier-1 ALMM & DCR compliant Mono PERC and TOPCon Bifacial solar panels (25 to 30-year performance warranty)
 - **Inverters**: High-efficiency grid-tied smart string inverters with Wi-Fi IoT real-time generation tracking
 - **Mounting Structures**: Hot-dip galvanized steel engineered to withstand wind speeds up to 150 km/h
 
 ## Main Services & Interactive Tools
 - [Neonix Solar Homepage](https://www.neonixinfra.in/): Comprehensive overview of grid-tied, hybrid, and off-grid rooftop solar plants for residential, commercial, and industrial properties.
-- [Residential Solar](https://www.neonixinfra.in/residential-solar): Turnkey residential rooftop solar systems with up to ₹78,000 PM Surya Ghar direct bank subsidy and net-metering.
+- [Residential Solar](https://www.neonixinfra.in/residential-solar): Turnkey residential rooftop solar systems with up to ₹78,000 PM Surya Ghar direct bank subsidy and net metering.
 - [PM Surya Ghar Yojana Guide](https://www.neonixinfra.in/pm-surya-ghar-yojana): Complete 2026 scheme breakdown, ₹78,000 central DBT subsidy slabs, 7% bank loan details, and step-by-step registration guide.
 - [Commercial Solar](https://www.neonixinfra.in/commercial-solar): Commercial solar power plants for offices, schools, and hospitals with 40% accelerated tax depreciation and 3-year payback.
-- [Industrial Solar](https://www.neonixinfra.in/industrial-solar): MW-scale industrial solar power plants for factories and warehouses with non-penetrating shed clamps and HT net-metering.
+- [Industrial Solar](https://www.neonixinfra.in/industrial-solar): MW-scale industrial solar power plants for factories and warehouses with non-penetrating shed clamps and HT net metering.
 - [Solar Care & AMC](https://www.neonixinfra.in/solar-amc): Preventive solar maintenance, RO demineralized panel washing, thermal imaging, and generation protection.
 - [Solar ROI & Savings Calculator](https://www.neonixinfra.in/solar-calculator): Interactive tool to calculate system capacity, monthly bill savings, payback period, and PM Surya Ghar subsidy amounts.
 - [Rooftop Feasibility Diagnostic](https://www.neonixinfra.in/#feasibility-checker): 3-step diagnostic questionnaire evaluating rooftop area, shadow-free space, connection sanction load, and recommended kW capacity.

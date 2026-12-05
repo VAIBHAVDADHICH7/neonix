@@ -237,7 +237,7 @@ export default function ResidentialSolarPage() {
       billBefore: '₹8,450 / Month',
       billAfter: '₹210 / Month',
       annualSavings: '₹98,880 Saved / Year',
-      feedback: '"Our JVVNL bill went from over ₹8,000 down to just the fixed line meter charge. The ₹78,000 subsidy was in our SBI account within 26 days of net-metering."',
+      feedback: '"Our JVVNL bill went from over ₹8,000 down to just the fixed line meter charge. The ₹78,000 subsidy was in our SBI account within 26 days of net metering."',
       customer: 'Dr. Alok Sharma',
     },
     {
@@ -280,7 +280,7 @@ export default function ResidentialSolarPage() {
       a: 'Yes! With our 0% processing fee green bank loans (SBI, Canara, HDFC), your monthly EMI is typically lower than your current electricity bill! For example, on a 3 kW system, your monthly bill savings are ~₹3,950, while your solar EMI is only ~₹2,850. You save an extra ₹1,100 in cash every month from Day 1!',
     },
     {
-      q: 'How does the JVVNL net-metering application work for Jaipur homeowners?',
+      q: 'How does the JVVNL net metering application work for Jaipur homeowners?',
       a: 'Under JVVNL rules, your residential rooftop solar plant connects through an approved bi-directional net meter that credits surplus daytime solar units back to your account. Neonix handles 100% of the DISCOM paperwork, feeder transformer quota reservation, and on-site inspection. To review central government subsidy eligibility under PM Surya Ghar, visit our <a href="/pm-surya-ghar-yojana" class="text-[#00BFA6] font-bold underline hover:text-white">PM Surya Ghar Rajasthan Scheme Guide</a>.',
     },
   ];
@@ -333,7 +333,7 @@ export default function ResidentialSolarPage() {
                 </div>
 
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1] mb-5 text-white">
-                  Residential Rooftop Solar Panel Installation in Jaipur{' '}
+                  Residential Rooftop Solar Systems{' '}
                   <span className="bg-gradient-to-r from-[#00BFA6] via-[#0F9D58] to-[#10B981] bg-clip-text text-transparent">
                     (1kW–10kW)
                   </span>
@@ -341,7 +341,7 @@ export default function ResidentialSolarPage() {
                 </h1>
 
                 <p className="text-gray-200 text-sm sm:text-lg leading-relaxed mb-8 max-w-2xl">
-                  Cut household electricity bills by up to 90% with custom-engineered 1kW–10kW rooftop solar setups for Jaipur villas and residences. Featuring Tier-1 TopCon panels, elevated terrace pergolas, fast JVVNL net metering, and a cash-backed generation guarantee!
+                  Cut household electricity bills by up to 90% with custom-engineered 1kW–10kW rooftop solar setups across Rajasthan. Featuring Tier-1 TOPCon panels, elevated terrace pergolas, fast DISCOM net metering, and a cash-backed generation guarantee!
                 </p>
 
                 {/* 4 Value Pills */}
@@ -540,11 +540,10 @@ export default function ResidentialSolarPage() {
                     <button
                       type="button"
                       onClick={() => setLeadPreference('whatsapp')}
-                      className={`p-3 rounded-xl border text-left flex items-start gap-3 transition-all ${
-                        leadPreference === 'whatsapp'
-                          ? 'border-[#0F9D58] bg-[#0F9D58]/10 ring-2 ring-[#0F9D58]/30'
-                          : 'border-gray-200 bg-white hover:bg-gray-50'
-                      }`}
+                      className={`p-3 rounded-xl border text-left flex items-start gap-3 transition-all ${leadPreference === 'whatsapp'
+                        ? 'border-[#0F9D58] bg-[#0F9D58]/10 ring-2 ring-[#0F9D58]/30'
+                        : 'border-gray-200 bg-white hover:bg-gray-50'
+                        }`}
                     >
                       <span className="text-xl">⚡</span>
                       <div>
@@ -556,11 +555,10 @@ export default function ResidentialSolarPage() {
                     <button
                       type="button"
                       onClick={() => setLeadPreference('drone_survey')}
-                      className={`p-3 rounded-xl border text-left flex items-start gap-3 transition-all ${
-                        leadPreference === 'drone_survey'
-                          ? 'border-[#0F9D58] bg-[#0F9D58]/10 ring-2 ring-[#0F9D58]/30'
-                          : 'border-gray-200 bg-white hover:bg-gray-50'
-                      }`}
+                      className={`p-3 rounded-xl border text-left flex items-start gap-3 transition-all ${leadPreference === 'drone_survey'
+                        ? 'border-[#0F9D58] bg-[#0F9D58]/10 ring-2 ring-[#0F9D58]/30'
+                        : 'border-gray-200 bg-white hover:bg-gray-50'
+                        }`}
                     >
                       <span className="text-xl">🚁</span>
                       <div>
@@ -734,7 +732,7 @@ export default function ResidentialSolarPage() {
                 See Real Electricity Bills Slashed from ₹8,000+ to ₹200
               </h2>
               <p className="text-gray-600 text-sm mt-2">
-                Click a customer story to review actual bill numbers from Jaipur and Rajasthan DISCOMs.
+                Click a customer story to review actual bill numbers across Rajasthan DISCOMs.
               </p>
             </div>
 
@@ -744,11 +742,10 @@ export default function ResidentialSolarPage() {
                 <button
                   key={bp.id}
                   onClick={() => setActiveBillProof(bp.id)}
-                  className={`px-4 sm:px-6 py-3 rounded-2xl font-bold text-xs sm:text-sm transition-all ${
-                    activeBillProof === bp.id
-                      ? 'bg-[#0B132B] text-white shadow-md'
-                      : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-                  }`}
+                  className={`px-4 sm:px-6 py-3 rounded-2xl font-bold text-xs sm:text-sm transition-all ${activeBillProof === bp.id
+                    ? 'bg-[#0B132B] text-white shadow-md'
+                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                    }`}
                 >
                   {bp.location}
                 </button>
@@ -819,11 +816,10 @@ export default function ResidentialSolarPage() {
                 <button
                   key={opt.kw}
                   onClick={() => setSystemSize(opt.kw)}
-                  className={`px-4 sm:px-6 py-3 rounded-2xl font-bold text-xs sm:text-sm transition-all flex flex-col items-center ${
-                    isSelected
-                      ? 'bg-[#0F9D58] text-white shadow-[0_4px_20px_rgba(15,157,88,0.35)] scale-105'
-                      : 'bg-white text-gray-700 border border-gray-200 hover:border-[#0F9D58]/50 hover:bg-gray-50'
-                  }`}
+                  className={`px-4 sm:px-6 py-3 rounded-2xl font-bold text-xs sm:text-sm transition-all flex flex-col items-center ${isSelected
+                    ? 'bg-[#0F9D58] text-white shadow-[0_4px_20px_rgba(15,157,88,0.35)] scale-105'
+                    : 'bg-white text-gray-700 border border-gray-200 hover:border-[#0F9D58]/50 hover:bg-gray-50'
+                    }`}
                 >
                   <span>{opt.kw}kW System</span>
                   <span className={`text-[10px] font-normal mt-0.5 ${isSelected ? 'text-white/80' : 'text-gray-500'}`}>
@@ -1120,7 +1116,7 @@ export default function ResidentialSolarPage() {
               Limited Regional Substation Quota
             </span>
             <h2 className="text-2xl sm:text-4xl font-black mt-4 mb-4">
-              Reserve Your Substation Net-Metering Feasibility Before Capacity Fills Up
+              Reserve Your Substation Net Metering Feasibility Before Capacity Fills Up
             </h2>
             <p className="text-gray-300 text-xs sm:text-base mb-8 max-w-xl mx-auto">
               Schedule your free 3D drone shadow survey. Our certified engineer will inspect your roof, evaluate DISCOM feeder capacity, and deliver a zero-obligation proposal within 2 hours.

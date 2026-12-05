@@ -198,7 +198,7 @@ export default function CommercialSolarPage() {
       description: 'Air conditioning and retail lighting drive massive summer peak demand penalties. Solar generation peaks exactly when your chillers and display lights work hardest.',
       keyPoints: [
         'Protects against state DISCOM annual commercial tariff hikes',
-        'Net-metering banks surplus weekend generation for weekday use',
+        'Net metering banks surplus weekend generation for weekday use',
         'Attracts eco-conscious commercial clientele and guests',
       ],
       typicalSize: '15 kW to 100 kW',
@@ -523,11 +523,10 @@ export default function CommercialSolarPage() {
                     <button
                       type="button"
                       onClick={() => setLeadPreference('cfo_deck')}
-                      className={`p-3 rounded-xl border text-left flex items-start gap-3 transition-all ${
-                        leadPreference === 'cfo_deck'
-                          ? 'border-[#00BFA6] bg-[#00BFA6]/10 ring-2 ring-[#00BFA6]/30'
-                          : 'border-gray-200 bg-white hover:bg-gray-50'
-                      }`}
+                      className={`p-3 rounded-xl border text-left flex items-start gap-3 transition-all ${leadPreference === 'cfo_deck'
+                        ? 'border-[#00BFA6] bg-[#00BFA6]/10 ring-2 ring-[#00BFA6]/30'
+                        : 'border-gray-200 bg-white hover:bg-gray-50'
+                        }`}
                     >
                       <span className="text-xl">📊</span>
                       <div>
@@ -539,11 +538,10 @@ export default function CommercialSolarPage() {
                     <button
                       type="button"
                       onClick={() => setLeadPreference('site_audit')}
-                      className={`p-3 rounded-xl border text-left flex items-start gap-3 transition-all ${
-                        leadPreference === 'site_audit'
-                          ? 'border-[#00BFA6] bg-[#00BFA6]/10 ring-2 ring-[#00BFA6]/30'
-                          : 'border-gray-200 bg-white hover:bg-gray-50'
-                      }`}
+                      className={`p-3 rounded-xl border text-left flex items-start gap-3 transition-all ${leadPreference === 'site_audit'
+                        ? 'border-[#00BFA6] bg-[#00BFA6]/10 ring-2 ring-[#00BFA6]/30'
+                        : 'border-gray-200 bg-white hover:bg-gray-50'
+                        }`}
                     >
                       <span className="text-xl">🏛️</span>
                       <div>
@@ -650,7 +648,7 @@ export default function CommercialSolarPage() {
                           </span>
                         </div>
                         <div className="text-xs text-gray-300">
-                          Assigned to compile your Board/CA financial memorandum and transformer net-metering layout.
+                          Assigned to compile your Board/CA financial memorandum and transformer net metering layout.
                         </div>
                       </div>
                     </div>
@@ -837,11 +835,10 @@ export default function CommercialSolarPage() {
                 <button
                   key={sec.id}
                   onClick={() => setActiveTab(sec.id)}
-                  className={`px-4 sm:px-6 py-3 rounded-2xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 ${
-                    activeTab === sec.id
-                      ? 'bg-[#0B132B] text-white shadow-md'
-                      : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
-                  }`}
+                  className={`px-4 sm:px-6 py-3 rounded-2xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 ${activeTab === sec.id
+                    ? 'bg-[#0B132B] text-white shadow-md'
+                    : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
+                    }`}
                 >
                   <span>{sec.icon}</span>
                   <span>{sec.title}</span>

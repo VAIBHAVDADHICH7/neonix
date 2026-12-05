@@ -106,14 +106,14 @@ export default function PmSuryaGharPage() {
     },
     {
       step: '02',
-      title: 'Technical Feasibility Sanction',
+      title: 'Fast-Track Feasibility Sanction (≤10 kW Exempt)',
       duration: 'Day 2–7',
       actor: 'Local DISCOM',
-      desc: 'Your local DISCOM verifies transformer capacity on your distribution feeder and grants technical feasibility approval for net-metering synchronization.',
+      desc: 'Under the updated Electricity (Rights of Consumers) Rules, residential systems up to 10 kW are exempt from technical feasibility bottlenecks. Your DISCOM verifies transformer capacity and issues fast-track sanction.',
       details: [
-        'DISCOM checks transformer capacity limit (50% to 75% feeder ceiling)',
-        'Neonix tracks status daily via DISCOM portal API',
-        'Official approval letter issued directly on the National Portal',
+        'Fast-track approval: systems up to 10 kW exempted from cumbersome feasibility studies',
+        'DISCOM verifies transformer feeder capacity (up to 75%–100% hosting limit)',
+        'Official approval letter issued directly on the National Solar Portal within 7–15 days',
       ],
       icon: '⚡',
     },
@@ -260,12 +260,44 @@ export default function PmSuryaGharPage() {
       bank: 'Canara Bank ****3154',
       utr: 'PFMS/2026/DBT-MNRE-94120',
       creditDays: '23 Days post Net-meter',
-      feedback: 'We wanted an elevated terrace pergola so our family could still use our roof terrace. Neonix built an IIT-spec 8-foot raised structure and handled 100% of JdVVNL net-metering. Full subsidy received!',
+      feedback: 'We wanted an elevated terrace pergola so our family could still use our roof terrace. Neonix built an IIT-spec 8-foot raised structure and handled 100% of JdVVNL net metering. Full subsidy received!',
     },
   ];
 
   // FAQs
   const schemeFaqs = [
+    {
+      q: 'What is the new 10 kW fast-track technical feasibility exemption rule?',
+      a: 'Under the latest amendments to the Electricity (Rights of Consumers) Rules by the Ministry of Power, rooftop solar systems up to 10 kW capacity no longer require long, manual technical feasibility inspections by DISCOMs. Technical feasibility is either granted on a fast-track basis within 7 to 15 days or deemed approved, accelerating your rooftop installation significantly.',
+    },
+    {
+      q: 'What are Virtual Net Metering (VNM) and Group Net Metering (GNM) under Rajasthan RERC rules?',
+      a: 'The Rajasthan Electricity Regulatory Commission (RERC) officially introduced two major consumer benefits: Virtual Net Metering (VNM), which enables apartment owners without private roof access to participate in a shared rooftop solar plant and get individual bill deductions; and Group Net Metering (GNM), which allows an owner with multiple meters (e.g., home and business premises) under the same DISCOM (like JVVNL) to offset surplus solar power across their different connections.',
+    },
+    {
+      q: 'What is the "Give It Up" option if I want imported high-efficiency panels?',
+      a: 'To receive the central PM Surya Ghar subsidy of up to ₹78,000, you must use Indian-made DCR panels listed under MNRE’s ALMM. However, if you prefer imported high-efficiency panels (such as German or global N-Type TOPCon), you can choose the government’s official "Give It Up" option on the national portal to forego the subsidy while keeping 100% net metering rights, fast-track connection approvals, and long-term bill savings.',
+    },
+    {
+      q: 'When does JVVNL settle excess solar units exported to the grid?',
+      a: 'Under RERC regulations, any excess electricity units your solar panels generate and feed into the grid roll over month-to-month throughout the year. At the end of the financial year on March 31st, the DISCOM calculates your remaining surplus banked energy and provides financial settlement/credits on your bill at the RERC-approved benchmark tariff.',
+    },
+    {
+      q: 'What is the new 10 kW fast-track technical feasibility exemption rule?',
+      a: 'Under the latest amendments to the Electricity (Rights of Consumers) Rules by the Ministry of Power, rooftop solar systems up to 10 kW capacity no longer require long, manual technical feasibility inspections by DISCOMs. Technical feasibility is either granted on a fast-track basis within 7 to 15 days or deemed approved, accelerating your rooftop installation significantly.',
+    },
+    {
+      q: 'What are Virtual Net Metering (VNM) and Group Net Metering (GNM) under Rajasthan RERC rules?',
+      a: 'The Rajasthan Electricity Regulatory Commission (RERC) officially introduced two major consumer benefits: Virtual Net Metering (VNM), which enables apartment owners without private roof access to participate in a shared rooftop solar plant and get individual bill deductions; and Group Net Metering (GNM), which allows an owner with multiple meters (e.g., home and business premises) under the same DISCOM (like JVVNL) to offset surplus solar power across their different connections.',
+    },
+    {
+      q: 'What is the "Give It Up" option if I want imported high-efficiency panels?',
+      a: 'To receive the central PM Surya Ghar subsidy of up to ₹78,000, you must use Indian-made DCR panels listed under MNRE’s ALMM. However, if you prefer imported high-efficiency panels (such as German or global N-Type TOPCon), you can choose the government’s official "Give It Up" option on the national portal to forego the subsidy while keeping 100% net metering rights, fast-track connection approvals, and long-term bill savings.',
+    },
+    {
+      q: 'When does JVVNL settle excess solar units exported to the grid?',
+      a: 'Under RERC regulations, any excess electricity units your solar panels generate and feed into the grid roll over month-to-month throughout the year. At the end of the financial year on March 31st, the DISCOM calculates your remaining surplus banked energy and provides financial settlement/credits on your bill at the RERC-approved benchmark tariff.',
+    },
     {
       q: 'What is the exact subsidy amount under PM Surya Ghar Muft Bijli Yojana in 2026?',
       a: 'The central government provides a flat Direct Benefit Transfer (DBT) subsidy of: ₹30,000 for 1 kW system, ₹60,000 for 2 kW system, and ₹78,000 for 3 kW systems and above. For residential apartments and Group Housing Societies (GHS/RWA), the subsidy is ₹18,000 per kW up to 500 kW capacity for common facilities like elevators, water pumps, and common lighting.',
@@ -284,7 +316,7 @@ export default function PmSuryaGharPage() {
     },
     {
       q: 'Why should I apply immediately before my local transformer capacity quota closes?',
-      a: 'Under Central Electricity Authority (CEA) and State Electricity Regulatory Commission (RERC) rules, rooftop solar on any local distribution transformer is capped at 50% to 75% of the transformer rated capacity. If your neighbours or colony members install solar before you, your local transformer feeder quota becomes saturated! Once saturated, your net-metering application will be rejected or placed on an indefinite waiting list until the DISCOM upgrades the transformer. Booking now reserves your feeder slot.',
+      a: 'Under Central Electricity Authority (CEA) and State Electricity Regulatory Commission (RERC) rules, rooftop solar on any local distribution transformer is capped at 50% to 75% of the transformer rated capacity. If your neighbours or colony members install solar before you, your local transformer feeder quota becomes saturated! Once saturated, your net metering application will be rejected or placed on an indefinite waiting list until the DISCOM upgrades the transformer. Booking now reserves your feeder slot.',
     },
     {
       q: 'How do the 7% concessional bank loans work? Will my EMI be less than my bill savings?',
@@ -350,13 +382,13 @@ export default function PmSuryaGharPage() {
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1] mb-5 text-white">
                   PM Surya Ghar Muft Bijli Yojana Rajasthan:{' '}
                   <span className="bg-gradient-to-r from-[#00BFA6] via-[#0F9D58] to-[#10B981] bg-clip-text text-transparent">
-                    Eligibility, JVVNL Net Metering & Subsidy Guide
+                    Eligibility, JVVNL/DISCOM Net Metering & Subsidy Guide
                   </span>
 
                 </h1>
 
                 <p className="text-gray-200 text-sm sm:text-lg leading-relaxed mb-8 max-w-2xl">
-                  Official guide to claiming up to <strong className="text-white font-bold">₹78,000 direct bank DBT subsidy</strong> under PM Surya Ghar Muft Bijli Yojana in Rajasthan. Complete JVVNL net metering rules, feeder quota verification, and turnkey empanelled vendor execution by Neonix.
+                  Official guide to claiming up to <strong className="text-white font-bold">₹78,000 direct bank DBT subsidy</strong> under PM Surya Ghar Muft Bijli Yojana in Rajasthan. Complete JVVNL/DISCOM net metering rules, feeder quota verification, and turnkey empanelled vendor execution by Neonix.
                 </p>
 
                 {/* 4 Instant Scheme Metric Cards */}
@@ -407,7 +439,13 @@ export default function PmSuryaGharPage() {
                     <span className="text-[#00BFA6] font-bold">✓</span> Empanelled with JVVNL/AVVNL/JdVVNL
                   </span>
                   <span className="flex items-center gap-1.5">
-                    <span className="text-[#00BFA6] font-bold">✓</span> Zero Net-Metering Paperwork Hassle
+                    <span className="text-[#00BFA6] font-bold">✓</span> Zero Net Metering Paperwork Hassle
+                  </span>
+                  <span className="flex items-center gap-1.5">
+                    <span className="text-[#00BFA6] font-bold">✓</span> Fast-Track Feasibility (≤10 kW)
+                  </span>
+                  <span className="flex items-center gap-1.5">
+                    <span className="text-[#00BFA6] font-bold">✓</span> RERC Virtual & Group Net Metering
                   </span>
                 </div>
               </div>
@@ -444,6 +482,63 @@ export default function PmSuryaGharPage() {
                     <p className="text-[11px] text-gray-400 mt-2 border-t border-white/10 pt-2 leading-relaxed">
                       Zero vendor deductions. Government transfers 100% of financial assistance directly via Aadhaar-linked PFMS.
                     </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ── LATEST POLICY CHANGES HIGHLIGHT STRIP ── */}
+        <section className="py-12 bg-gradient-to-b from-[#070D1E] to-white text-white border-b border-gray-200">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="bg-[#0B132B] rounded-3xl p-6 sm:p-8 border border-white/10 shadow-2xl relative overflow-hidden">
+              <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 pb-6 border-b border-white/10">
+                <div>
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00BFA6]/15 border border-[#00BFA6]/30 text-[#00BFA6] text-xs font-bold uppercase tracking-wider mb-2">
+                    🏛️ Latest 2026 Regulatory Updates • MNRE & Rajasthan RERC
+                  </div>
+                  <h3 className="text-2xl sm:text-3xl font-black text-white">
+                    What Recent Solar Policy Changes Mean For You
+                  </h3>
+                </div>
+                <div className="text-xs text-gray-300">
+                  <span className="inline-block bg-[#0F9D58]/20 text-emerald-300 px-3 py-1.5 rounded-lg border border-[#0F9D58]/30 font-semibold">
+                    ✓ 100% Verified With DISCOM Guidelines
+                  </span>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div className="bg-white/5 border border-white/10 rounded-2xl p-4 hover:border-[#00BFA6]/40 transition-colors">
+                  <div className="text-2xl mb-2">⚡</div>
+                  <div className="text-sm font-bold text-white mb-1">Fast-Track Feasibility</div>
+                  <div className="text-xs text-gray-300 leading-relaxed">
+                    Systems up to <strong>10 kW are exempt</strong> from slow feasibility studies under Ministry of Power rules. Approvals issued within 7–15 days!
+                  </div>
+                </div>
+
+                <div className="bg-white/5 border border-white/10 rounded-2xl p-4 hover:border-[#00BFA6]/40 transition-colors">
+                  <div className="text-2xl mb-2">🏢</div>
+                  <div className="text-sm font-bold text-white mb-1">Virtual Net Metering</div>
+                  <div className="text-xs text-gray-300 leading-relaxed">
+                    Apartment & society residents without private roofs can now participate in <strong>shared community solar</strong> under RERC rules.
+                  </div>
+                </div>
+
+                <div className="bg-white/5 border border-white/10 rounded-2xl p-4 hover:border-[#00BFA6]/40 transition-colors">
+                  <div className="text-2xl mb-2">🔄</div>
+                  <div className="text-sm font-bold text-white mb-1">Group Net Metering</div>
+                  <div className="text-xs text-gray-300 leading-relaxed">
+                    Install solar at home and offset excess units against the electricity bills of your <strong>shop, office, or second connection</strong> in Rajasthan.
+                  </div>
+                </div>
+
+                <div className="bg-white/5 border border-white/10 rounded-2xl p-4 hover:border-[#00BFA6]/40 transition-colors">
+                  <div className="text-2xl mb-2">🗓️</div>
+                  <div className="text-sm font-bold text-white mb-1">Annual March Settlement</div>
+                  <div className="text-xs text-gray-300 leading-relaxed">
+                    Excess units roll over month-to-month and are settled <strong>every March 31st</strong> at RERC benchmark rates, with zero seasonal wasted power.
                   </div>
                 </div>
               </div>
@@ -635,14 +730,14 @@ export default function PmSuryaGharPage() {
                         Sweet Spot
                       </span>
                     </td>
-                    <td className="py-3.5 px-4 font-black text-[#0F9D58] text-base">₹78,000</td>
+                    <td className="py-3.5 px-4 font-black text-[#0F9D58] text-base">₹78,000 (Central Cap)</td>
                     <td className="py-3.5 px-4 text-gray-600">₹60k (1st 2 kW) + ₹18k (3rd kW)</td>
                     <td className="py-3.5 px-4 font-bold text-gray-900">360 - 420 Units</td>
                     <td className="py-3.5 px-4 text-xs text-emerald-800 font-semibold">Max Residential Cap</td>
                   </tr>
                   <tr className="hover:bg-gray-50 transition-colors">
                     <td className="py-3.5 px-4 sm:px-6 font-bold text-gray-900">Above 3 kW (Up to 10 kW)</td>
-                    <td className="py-3.5 px-4 font-black text-[#0F9D58]">₹78,000</td>
+                    <td className="py-3.5 px-4 font-black text-[#0F9D58]">₹78,000 (Central Cap)</td>
                     <td className="py-3.5 px-4 text-gray-500">Capped at ₹78,000 max</td>
                     <td className="py-3.5 px-4 font-semibold text-gray-900">450 - 1,400 Units</td>
                     <td className="py-3.5 px-4 text-xs text-gray-600">Three Phase Meter Mandatory</td>
@@ -958,7 +1053,7 @@ export default function PmSuryaGharPage() {
                       Often delayed 60 to 120 days due to clerical mistakes in commissioning upload.
                     </td>
                     <td className="py-4 px-6 text-emerald-700 font-bold bg-emerald-50/30">
-                      Direct bank credit within 30 days of net-metering. Real-time portal tracking.
+                      Direct bank credit within 30 days of net metering. Real-time portal tracking.
                     </td>
                   </tr>
                   <tr className="hover:bg-gray-50">
@@ -1153,7 +1248,7 @@ export default function PmSuryaGharPage() {
                 <div>
                   <div className="text-sm font-bold text-white">Passport Size Photograph of Applicant</div>
                   <div className="text-xs text-gray-300 mt-0.5">
-                    Required for DISCOM net-metering physical application dossier.
+                    Required for DISCOM net metering physical application dossier.
                   </div>
                 </div>
               </label>
@@ -1266,7 +1361,7 @@ export default function PmSuryaGharPage() {
             </h2>
 
             <p className="text-gray-200 text-sm sm:text-base leading-relaxed mb-8 max-w-2xl mx-auto">
-              Don’t let your local transformer capacity fill up. Neonix handles 100% of your PM Surya Ghar portal paperwork, DISCOM net-metering, and IIT-anchored rooftop installation.
+              Don’t let your local transformer capacity fill up. Neonix handles 100% of your PM Surya Ghar portal paperwork, DISCOM net metering, and IIT-anchored rooftop installation.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4">

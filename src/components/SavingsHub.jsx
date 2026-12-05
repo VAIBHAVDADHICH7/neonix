@@ -85,9 +85,8 @@ export default function SavingsHub({ onOpenConsultation }) {
       </div>
 
       {/* ── TAB 1: BILL TRANSFORMATION SLIDER ── */}
-      {activeTab === 'slider' && (
-        <div className="max-w-5xl mx-auto reveal-scale transition-all duration-300">
-          <SpotlightCard className="bg-[#0F172A] text-white p-5 sm:p-8 lg:p-10 rounded-3xl border border-white/15 shadow-2xl relative overflow-hidden" spotlightColor="rgba(15, 157, 88, 0.15)">
+      <div className={activeTab === 'slider' ? 'max-w-5xl mx-auto transition-all duration-300' : 'hidden'}>
+        <SpotlightCard className="bg-[#0F172A] text-white p-5 sm:p-8 lg:p-10 rounded-3xl border border-white/15 shadow-2xl relative overflow-hidden" spotlightColor="rgba(15, 157, 88, 0.15)">
             {/* Slider to adjust bill */}
             <div className="mb-8 pb-6 border-b border-white/15">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
@@ -201,13 +200,11 @@ export default function SavingsHub({ onOpenConsultation }) {
                 Claim This Estimate & Survey →
               </button>
             </div>
-          </SpotlightCard>
+            </SpotlightCard>
         </div>
-      )}
 
       {/* ── TAB 2: GOVT SUBSIDY PACKAGES ── */}
-      {activeTab === 'subsidy' && (
-        <div className="max-w-5xl mx-auto reveal-scale transition-all duration-300 space-y-8">
+      <div className={activeTab === 'subsidy' ? 'max-w-5xl mx-auto transition-all duration-300 space-y-8' : 'hidden'}>
           {/* Rate Cards Table */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {subsidyPackages.map((pkg) => (
@@ -279,11 +276,9 @@ export default function SavingsHub({ onOpenConsultation }) {
             </div>
           </div>
         </div>
-      )}
 
       {/* ── TAB 3: ROOF FEASIBILITY QUIZ ── */}
-      {activeTab === 'quiz' && (
-        <div className="max-w-3xl mx-auto reveal-scale transition-all duration-300">
+      <div className={activeTab === 'quiz' ? 'max-w-3xl mx-auto transition-all duration-300' : 'hidden'}>
           <SpotlightCard className="bg-white p-5 sm:p-8 lg:p-10 rounded-3xl border border-slate-200 shadow-xl relative overflow-hidden" spotlightColor="rgba(15, 157, 88, 0.08)">
             {!quizCompleted ? (
               <div>
@@ -409,7 +404,6 @@ export default function SavingsHub({ onOpenConsultation }) {
             )}
           </SpotlightCard>
         </div>
-      )}
 
       {/* ── DEEP DIVE GATEWAY CARD ── */}
       <div className="mt-10 sm:mt-14 max-w-5xl mx-auto">

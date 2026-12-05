@@ -38,10 +38,10 @@ export default function Testimonials() {
           <span className="text-xs font-bold uppercase tracking-wider text-[#0b7542]">Customer Stories</span>
         </div>
         <h2 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-[#111827] tracking-tight">
-          Trusted by 500+ Happy Solar Rooftops
+          Trusted by 500+ Homes &amp; Businesses
         </h2>
         <p className="text-[#374151] text-xs sm:text-base md:text-lg mt-2 sm:mt-3 font-normal">
-          Hear from real homeowners and businesses who transitioned to zero-cost clean electricity with Neonix.
+          Hear from homeowners and businesses across Rajasthan who lowered their electricity bills with Neonix.
         </p>
       </div>
 
@@ -69,6 +69,9 @@ export default function Testimonials() {
 
               <h3 className="text-base sm:text-lg font-bold text-[#111827]">{current.author}</h3>
               <p className="text-[11px] sm:text-xs text-[#4B5563] font-semibold mt-0.5">{current.role}</p>
+              {current.location && (
+                <p className="text-[11px] sm:text-xs text-[#0b7542] font-bold mt-1">📍 {current.location}</p>
+              )}
 
               {/* Rating stars */}
               <div className="flex gap-1 mt-2 text-[#D97706] text-xs sm:text-sm" aria-label="5 out of 5 stars rating">
@@ -143,6 +146,32 @@ export default function Testimonials() {
           </div>
 
         </SpotlightCard>
+
+        {/* Verified Jaipur Installation Selector Cards (keeps all Jaipur customer stories visible & crawlable) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-5">
+          {testimonials.map((t, idx) => {
+            const isSelected = currentIndex === idx;
+            return (
+              <button
+                key={t.id}
+                type="button"
+                onClick={() => setCurrentIndex(idx)}
+                className={`text-left p-3.5 rounded-2xl border transition-all cursor-pointer ${
+                  isSelected
+                    ? 'bg-emerald-50/90 border-[#0F9D58] shadow-sm'
+                    : 'bg-white border-gray-200 hover:border-[#0F9D58]/50'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2 mb-1">
+                  <span className="text-xs font-extrabold text-[#111827] truncate">{t.author}</span>
+                  <span className="text-[10px] font-bold text-[#0b7542] shrink-0">{t.savings}</span>
+                </div>
+                <p className="text-[11px] text-[#0d8070] font-semibold truncate">📍 {t.location}</p>
+                <p className="text-[11px] text-[#4B5563] mt-0.5 truncate">{t.system}</p>
+              </button>
+            );
+          })}
+        </div>
       </div>
 
     </section>
